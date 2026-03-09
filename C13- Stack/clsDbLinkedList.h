@@ -36,6 +36,7 @@ public:
 			cout << Current->value << " ";
 			Current = Current->next;
 		}
+		
 	}
 	Node* Find(T value) {
 		if(head == NULL)return NULL;

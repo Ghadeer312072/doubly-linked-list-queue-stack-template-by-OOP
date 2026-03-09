@@ -5,53 +5,57 @@
 using namespace std;
 int main()
 {
-	//clsDbLinkedList<int>  myList;
-	//myList.InsertAtBeginning(1);
-	//myList.InsertAtBeginning(2);
-	//myList.InsertAtBeginning(3);
-	//myList.InsertAtBeginning(4);
-	//myList.InsertAtBeginning(5);
-	//myList.InsertAtBeginning(6);
-	//myList.Print();
-	//cout << "Number of items in the Linked List = " << myList.Size() << endl;
-	//clsDbLinkedList<int>::Node* n1 = myList.Find(1);
-	//if (n1 == NULL)cout << "\nNode not Found\n";
-	//myList.InsertAfter(n1, 500);
-	//myList.Print();
-	//cout << "Number of items in the Linked List = " << myList.Size() << endl;
+	clsMyQueue <int> myQueue;
+	myQueue.Push(10);
+	myQueue.Push(20);
+	myQueue.Push(30);
+	myQueue.Push(40);
+	myQueue.Push(50);
+	myQueue.Print();
 
-	//n1 = myList.Find(6);
-	//myList.InsertAfter(n1, 88);
-	//myList.Print();
-	//cout << "Number of items in the Linked List = " << myList.Size() << endl;
 
-	//myList.InsertAtEnd(33);
-	//myList.Print();
-	//cout << "Number of items in the Linked List = " << myList.Size() << endl;
+	cout << "Size: " << myQueue.Size() << endl;
+	cout << "Front: " << myQueue.Front() << endl;
+	cout << "Back: " << myQueue.Back() << endl;
+	cout << "\nQueue after pop(): \n";
+	myQueue.pop();
+	myQueue.Print();
 
-	//n1 = myList.Find(88);
-	//myList.DeleteNode(n1);
-	//myList.Print();
-	//cout << "Number of items in the Linked List = " << myList.Size() << endl;
 
-	//myList.DeleteFirstNode();
-	//myList.Print();
-	//cout << "Number of items in the Linked List = " << myList.Size() << endl;
+	//Extension #1
+	cout << "\n\n Item(2) : " << myQueue.GetItem(2);
 
-	//myList.DeleteLastNode();
-	//myList.Print();
-	//cout << "Number of items in the Linked List = " << myList.Size() << endl;
+	//Extension #2
+	myQueue.Reverse();
+	cout << "\n\nQueue after reverse() : \n";
+	myQueue.Print();
 
-	////myList.Clear();
-	////myList.Print();
-	//myList.Reverse();
-	//myList.Print();
-	//cout<<myList.GetNode(2)->value<<endl;
-	//cout << myList.GetItem(3) << endl;
-	//myList.GetUpdateItem(3, 33);
-	//cout << myList.GetItem(3) << endl;
-	//myList.InsertAfterIndex(2, 44);
-	//cout << myList.GetItem(3) << endl;
+	//Extension #3
+	myQueue.UpdateItem(2, 600);
+	cout << "\n\nQueue after updating Item(2) to 600 : \n";
+	myQueue.Print();
+
+	//Extension #4
+	myQueue.InsertAfter(2, 800);
+	cout << "\n\nQueue after Inserting 800 after Item(2) : \n";
+	myQueue.Print();
+
+
+	//Extension #5
+	myQueue.InsertAtFront(1000);
+	cout << "\n\nQueue after Inserting 1000 at front: \n";
+	myQueue.Print();
+
+	//Extension #6
+	myQueue.InsertAtBack(2000);
+	cout << "\n\nQueue after Inserting 2000 at back: \n";
+	myQueue.Print();
+
+	//Extension #7
+	myQueue.Clear();
+	cout << "\n\nQueue after Clear(): \n";
+	myQueue.Print();
+	cout << "\n================================Stack================================\n\n";
 
 	clsMyStack<int> myStack;
 	myStack.Push(10);
@@ -66,23 +70,23 @@ int main()
 	cout << "Stack size: " << myStack.Size()<<endl;
 	cout << "Stack Top: " << myStack.Top() << endl;
 	cout << "Stack Bottom: " << myStack.Bottom() << endl;
-
+	cout << "\nStack after pop:\n";
 	myStack.pop();
 	myStack.Print();
 
-	cout << "Stack after reverse:\n";
+	cout << "\nStack after reverse:";
 	myStack.Reverse();
 	myStack.Print();
 
-	cout << "Stack after updating item(2) to 600:\n";
+	cout << "\nStack after updating item(2) to 600:";
 	myStack.UpdateItem(2, 600);
 	myStack.Print();
 
-	cout << "Stack after inserting 800 after item(2):\n";
+	cout << "\nStack after inserting 800 after item(2):";
 	myStack.InsertAfter(2, 800);
 	myStack.Print();
 
-	cout << "Stack after inserting 1000 at top():\n";
+	cout << "\nStack after inserting 1000 at top():";
 	myStack.InsertAtBack( 1000);
 	myStack.Print();
 
